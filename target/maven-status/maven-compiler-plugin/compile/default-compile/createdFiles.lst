@@ -1,0 +1,4 @@
+com\weather\controller\WeatherController.class
+com\weather\WeatherAppApplication.class
+com\weather\model\WeatherData.class
+com\weather\service\WeatherService.class
